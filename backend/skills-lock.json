@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "api-designer": {
+      "commit": "d198c5cc844fb8a7e9817993c3e37d0ae32017d0",
+      "computedHash": "1ea51c6f9b6c65d4f93446017bac769fa4d3ac3cdb1197195518caea2e10165d",
+      "skillPath": "plugin/skills/api-designer/SKILL.md",
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github"
+    },
+    "caveman": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "laravel-database": {
+      "commit": "a41cb756735381d6293fed5523d8140bb287a9b3",
+      "computedHash": "3457ce2b612b22cfb65ac7e86778d115040fb60c705b0d0ff4971df821b4da94",
+      "skillPath": "skills/laravel-database/SKILL.md",
+      "source": "hadyfayed/laravel-agent",
+      "sourceType": "github"
+    },
+    "laravel-patterns": {
+      "commit": "a41cb756735381d6293fed5523d8140bb287a9b3",
+      "computedHash": "89f75695829ea187f215dffb878bf66c333cb7bb928fcccff712c6aa74ab77ba",
+      "skillPath": "skills/laravel-patterns/SKILL.md",
+      "source": "hadyfayed/laravel-agent",
+      "sourceType": "github"
+    },
+    "security-reviewer": {
+      "commit": "d198c5cc844fb8a7e9817993c3e37d0ae32017d0",
+      "computedHash": "9c00e191a50974369e26091abfd5d291fe9ee5ea6c3d59fa89fb62612c25207f",
+      "skillPath": "plugin/skills/security-reviewer/SKILL.md",
+      "source": "Jeffallan/claude-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
