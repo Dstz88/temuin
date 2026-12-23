@@ -1,5 +1,33 @@
-# Vue 3 + Vite
+# TEMUIN frontend
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Frontend TEMUIN memakai Vue 3, Vite, Vue Router, Axios, dan Lucide Vue.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Menjalankan aplikasi
+
+```sh
+npm install
+npm run dev
+```
+
+Build untuk produksi:
+
+```sh
+npm run build
+```
+
+## Struktur sumber
+
+```text
+src/
+├── components/       # Header, footer, dan kartu reusable
+├── router/           # Rute Vue Router
+├── services/         # Axios API client
+├── views/public/     # Halaman publik
+├── App.vue
+├── main.js
+└── style.css
+```
+
+API client memakai `http://127.0.0.1:8000/api` secara default. Atur
+`VITE_API_BASE_URL` di file `.env.local` untuk mengganti base URL.
+Homepage saat ini memakai profil teknisi contoh dan belum meminta data API.
